@@ -1,0 +1,17 @@
+{
+  "name": "dragon-girl-widget",
+  "version": "2.4.0",
+  "description": "管理本机 Windows 小笨龙挂件，提供桌面任务气泡、用量账本和笔记面板。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "小笨龙挂件",
+    "shortDescription": "Windows 桌宠、任务状态气泡和本地笔记面板",
+    "longDescription": "在 Windows 上启动、检查和关闭小笨龙挂件。挂件支持 Work 和 Codex 状态气泡、Codex 用量账本、本地笔记搜索、学习计划和复习清单。",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": ["启动小笨龙挂件", "看看小笨龙挂件是否在运行", "退出小笨龙挂件"],
+    "brandColor": "#6C4C99",
+    "composerIcon": "./assets/dragon-girl.png",
+    "logo": "./assets/dragon-girl.png"
+  }
+}

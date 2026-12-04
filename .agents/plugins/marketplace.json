@@ -1,0 +1,20 @@
+{
+  "name": "little-dragon-tools",
+  "interface": {
+    "displayName": "小笨龙工具箱"
+  },
+  "plugins": [
+    {
+      "name": "dragon-girl-widget",
+      "source": {"source": "local", "path": "./plugins/dragon-girl-widget"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    },
+    {
+      "name": "study-notes",
+      "source": {"source": "local", "path": "./plugins/study-notes"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Education & Research"
+    }
+  ]
+}

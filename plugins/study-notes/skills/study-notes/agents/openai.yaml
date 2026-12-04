@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习笔记"
+  short_description: "归档每节课的知识点、代码和疑问，并用原来的课程笔记复习"
+  default_prompt: "用 $study-notes 把这节课的知识点、代码和疑问整理成笔记。"

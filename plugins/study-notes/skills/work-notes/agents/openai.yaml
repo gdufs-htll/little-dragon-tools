@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codex 工作笔记"
+  short_description: "按项目记录代码改动、验证结果和待办，并查找以前的任务记录"

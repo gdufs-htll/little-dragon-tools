@@ -1,0 +1,19 @@
+{
+  "name": "study-notes",
+  "version": "0.5.0",
+  "description": "整理并复习课后笔记，记录 Codex 项目改动、验证和后续事项。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "学习与工作笔记",
+    "shortDescription": "按课程和项目归档学习笔记与 Codex 工作笔记",
+    "longDescription": "把课程知识、代码和疑问整理成学习笔记，也能按项目记录 Codex 实际完成的改动、验证结果和待办。笔记以 Markdown 保存到本机，支持正文搜索、补记、互动复习和错因记录，保存后提供回读结果和文件链接。",
+    "category": "Education & Research",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": [
+      "这节课学完了，把刚才的知识点、代码和疑问整理成笔记。",
+      "用我之前的课程笔记带我复习，一次问一道题。",
+      "把这次代码改动和验证结果记成工作笔记。"
+    ],
+    "brandColor": "#6C4C99"
+  }
+}
